@@ -1,0 +1,1 @@
+Technical Help@@@ #.#.#1 855.662.4436 #.#>#>#.Lexmark Scanner tech support number@Lexmark Scanner tech support phone number@@Lexmark scanner customer service phone number@@Lexmark Scanner support number
