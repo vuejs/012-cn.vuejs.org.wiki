@@ -1,0 +1,1 @@
+Technical Help@@@ #.#.#1 855.662.4436 #.#>#>#.Brother Scanner tech support number@Brother Scanner tech support phone number@@Brother scanner customer service phone number@@Brother Scanner support number
