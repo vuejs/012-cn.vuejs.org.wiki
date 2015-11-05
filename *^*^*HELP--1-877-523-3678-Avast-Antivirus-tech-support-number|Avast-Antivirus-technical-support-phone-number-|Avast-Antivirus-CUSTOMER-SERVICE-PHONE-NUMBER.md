@@ -1,0 +1,1 @@
+*^*^*HELP +1 877 523 3678 Avast Antivirus tech support number|Avast Antivirus technical support phone number |Avast Antivirus CUSTOMER SERVICE PHONE NUMBER
